@@ -2,7 +2,7 @@
 
 Hi! I'm Prajwal, an **Industrial Engineering graduate** working at the intersection of **AI, software development, and data analytics**.
 
-Hands-on experience building **RAG-based AI assistants and SaaS applications**, alongside developing data-driven projects using **SQL, Python, and Power BI**.
+I have hands-on experience developing **RAG-based AI assistants and SaaS applications**, while also working on data-driven projects using **SQL, Python, and Power BI**.
 
 I enjoy **learning by building, solving problems, and exploring new technologies**.
 
