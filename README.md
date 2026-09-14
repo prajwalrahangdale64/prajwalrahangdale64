@@ -8,7 +8,7 @@ I enjoy **learning by building, solving problems, and exploring new technologies
 
 ---
 
-## 💼 Internship Experience
+## 💼 Internship Experience (TiU Consulting)
 
 #### 1. AI Assistant — RAG Chatbot | EvictSure
 
