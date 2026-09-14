@@ -61,7 +61,7 @@ I enjoy **learning by building, solving problems, and exploring new technologies
 | Area | Technologies |
 |---|---|
 | **Data Analytics** | Advanced SQL · Python · Power BI · Excel · NumPy · Pandas · Matplotlib · Seaborn |
-| **Application Development** | JavaScript · HTML · TypeScript · Node.js · Express.js · Airtable |
+| **Software Development** | JavaScript · HTML · TypeScript · Node.js · Express.js · Airtable |
 | **AI & LLMs** | RAG · OpenAI · Claude · Gemini · Claude Code |
 | **Testing & Version Control** | Playwright · Git · GitHub |
 
