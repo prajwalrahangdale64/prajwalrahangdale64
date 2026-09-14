@@ -1,6 +1,6 @@
 ## 👨‍💻 About Me
 
-Hi! I'm Prajwal, an **Industrial Engineering graduate** working at the intersection of **AI, software development, and data analytics**.
+Hi! I'm Prajwal, currently an **intern at TiU Consulting** and an **Industrial Engineering graduate**, working at the intersection of **AI, software development, and data analytics**.
 
 I have hands-on experience developing **RAG-based AI assistants and SaaS applications**, while also working on data-driven projects using **SQL, Python, and Power BI**.
 
