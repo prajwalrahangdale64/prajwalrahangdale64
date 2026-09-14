@@ -50,7 +50,7 @@ I enjoy **learning by building, solving problems, and exploring new technologies
 
 - **AdventureWorks Report:** Created an interactive Power BI dashboard analyzing revenue, profit, orders, and return trends across products, regions, and customers using AdventureWorks data.
 
-### 🤖 AI & Full Stack Projects
+### 🤖 AI Projects
 
 - **AI Code Reviewer:** Developed an AI-powered code reviewer that analyzes uploaded files, pasted code, or GitHub PRs and provides structured feedback on readability, security, best practices, maintainability, fixes, and an overall score.
 
