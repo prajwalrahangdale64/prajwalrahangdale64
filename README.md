@@ -8,35 +8,23 @@ I enjoy **learning by building, solving problems, and exploring new technologies
 
 ---
 
-## 💼 Internship Experience (TiU Consulting)
+## 🌱 Internship Experience | TiU Consulting
 
-#### 1. AI Assistant — RAG Chatbot | EvictSure
+**EvictSure AI Assistant** | RAG Chatbot
+- Developed the EvictSure AI Assistant end-to-end, focusing on **RAG architecture and keyword-based knowledge routing**.
+- Improved **answer accuracy and performance** by expanding the knowledge base, resolving bugs, and testing chatbot workflows.
+- **Tech Stack & Development:** Built the **RAG-based chatbot** with **JavaScript/HTML, TypeScript, Node.js, and Express**, integrating **Azure OpenAI, Claude, and Gemini** as LLM providers, with **Claude Code** for AI-assisted development.
 
-- **Architecture & Workflow:** Developed the EvictSure AI Assistant end-to-end, focusing on **RAG architecture and keyword-based knowledge routing**. The request flows through **chat widget → AI Assistant service → keyword-based knowledge routing → prompt assembly → LLM provider → citation guard → response**.
+**Foreclosure (FCL)** | SaaS Case Management Platform for Law Firms
+- Developed **full-stack features for a multi-tenant platform**, focusing on the **manual case creation flow**, where each case is **built from client entity, loan, property, and borrower details**, **cleared through a conflict check**, and **assigned a state-specific timeline**.
+- Implemented **unit, integration, regression, and Playwright end-to-end testing** across the application to ensure functionality and stability.
+- **Tech Stack & Development:** Built with **JavaScript/HTML, TypeScript, Node.js, Express, and Airtable**, with **Claude Code** for AI-assisted development.
 
-- **Knowledge Routing & Fallbacks:** Routes each query to relevant topical packs; when the available knowledge is insufficient, it **searches additional packs within a capped limit, then performs a code search**, with **knowledge gaps and other errors logged on a SuperAdmin-gated screen**.
+**Debugging Approach**
+- Reproduced issues, traced them to their **root cause**, implemented fixes, and tested them to **prevent regressions**.
 
-- **Tech Stack & Development:** Built the **RAG-based chatbot** with **JavaScript/HTML, TypeScript, Node.js, and Express**, integrating **Azure OpenAI, Claude, and Gemini as LLM providers**, with **Claude Code** for AI-assisted development.
-
-- **Testing & Improvements:** Tested chatbot functionality and workflows while **updating the knowledge base, resolving bugs, and optimizing performance**.
-
-#### 2. Foreclosure (FCL) — SaaS Case Management Platform for Law Firms | *In Progress*
-
-- **Architecture & Stack:** Developing a multi-tenant foreclosure case-management platform using **JavaScript/HTML, Node.js, Express, TypeScript, and Airtable**, with an architecture connecting the UI, API, and database.
-
-- **Modules & Development:** Developing **Entity, Client Portfolio, Property, Referrals, NetDirector Ingestion, and Cases modules**. Referrals support **manual case creation**, while NetDirector Ingestion accepts **cases through the NetDirector Global API**.
-
-- **Development & Tools:** Using **Claude Code** for AI-assisted development.
-
-- **Testing:** Implementing **unit, integration, regression, and Playwright end-to-end testing** across the application to ensure functionality and stability.
-
-#### 3. **Debugging Approach:** 
-
-- Reproducing issues, tracing them to their **root cause**, implementing and testing fixes, and verifying the changes to prevent **regressions**.
-
-#### 4. **Git & GitHub:** 
-
-- Managing development through feature branches, staging and committing changes, pushing and pulling updates, raising pull requests, merging branches, and resolving merge conflicts.
+**Git & GitHub**
+- Followed a **feature-branch workflow**: **pulled the latest changes** to stay in sync, staged and committed work, **pushed** it to GitHub, and **merged branches**, resolving any conflicts.
 
 ---
 
