@@ -8,6 +8,22 @@ I enjoy **learning by building, solving problems, and exploring new technologies
 
 ---
 
+## 💼 Experience | TiU Consulting
+
+**EvictSure AI Assistant** | RAG Chatbot
+- Upgraded the chatbot from keyword-based routing to **vector search**, using an **embedding model** to match questions by meaning rather than exact words.
+- Reduced the knowledge sent to the LLM per question by **more than 50%**, while keeping keyword routing as a fallback.
+- **Tech Stack & Development:** Built with **TypeScript, Node.js, and Express**, using **GPT-5.2** (LLM) and **text-embedding-3-small** (embedding model) via **Azure OpenAI**, with **Claude Code** for AI-assisted development.
+
+**Foreclosure (FCL)** | SaaS Case Management Platform for Law Firms
+- Integrated **NetDirector, a global API**, to automate **inbound foreclosure referrals** and **outbound updates to servicers and investors**.
+- Developed a **file import feature** that autofills case details from **XML, CSV, and PDF files**, using **Azure AI Document Intelligence** for PDFs.
+- Enhanced **document generation (PrintMerge)** by mapping **template variables to case fields**, so legal documents are automatically filled with case data.
+- Worked on migrating the platform's database from **Airtable to PostgreSQL**, using **Prisma** to manage the database schema.
+- **Tech Stack & Development:** Built with **JavaScript/HTML, TypeScript, Node.js, and Express**, using **Airtable, PostgreSQL, and Prisma** for data, with **Claude Code** for AI-assisted development.
+
+---
+
 ## 🌱 Internship Experience | TiU Consulting
 
 **EvictSure AI Assistant** | RAG Chatbot
