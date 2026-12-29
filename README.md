@@ -19,7 +19,7 @@ I enjoy **learning by building, solving problems, and exploring new technologies
 - Integrated **NetDirector, a global API**, to automate **inbound foreclosure referrals** and **outbound updates to servicers and investors**.
 - Developed a **file import feature** that autofills case details from **XML, CSV, and PDF files**, using **Azure AI Document Intelligence** for PDFs.
 - Enhanced **document generation (PrintMerge)** by mapping **template variables to case fields**, so legal documents are automatically filled with case data.
-- Worked on migrating the platform's database from **Airtable to PostgreSQL**, using **Prisma** to manage the database schema.
+- Worked on migrating the platform's database from **Airtable to PostgreSQL**, using **Prisma migration scripts** to update the database schema.
 - **Tech Stack & Development:** Built with **JavaScript/HTML, TypeScript, Node.js, and Express**, using **Airtable, PostgreSQL, and Prisma** for data, with **Claude Code** for AI-assisted development.
 
 ---
